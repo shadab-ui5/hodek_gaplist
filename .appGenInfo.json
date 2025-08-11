@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Aug 11 2025 09:32:55 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "https://my426294.s4hana.cloud.sap/sap/opu/odata/sap/ZCOPQ_REPORT_SER_B",
+    "appName": "zcopq",
+    "appTitle": "Cost of Poor Quality Report - ZCOPQ",
+    "appDescription": "Cost of Poor Quality Report - ZCOPQ",
+    "appNamespace": "",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.130.11",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.18.4",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZCOPQ_CDS"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
